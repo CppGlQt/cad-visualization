@@ -1,0 +1,6 @@
+<RCC>
+    <qresource prefix="/">
+        <file>body.frag</file>
+        <file>body.vsh</file>
+    </qresource>
+</RCC>

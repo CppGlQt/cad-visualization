@@ -1,0 +1,6 @@
+<RCC>
+    <qresource prefix="/">
+        <file>body_fragment.glsl</file>
+        <file>body_vertex.glsl</file>
+    </qresource>
+</RCC>
