@@ -15,12 +15,14 @@ Adjust paths to OpenCascade and Qt in CMakeLists.txt for your system.
 
 ## Episodes
 
-| 1 | CAD Model Triangulation      | [YouTube](https://youtu.be/O4eI0UdHZBQ) | [01-triangulation](./01-triangulation/) |
-| 2 | Model Rendering in Qt        | [YouTube](https://youtu.be/97R_SklZhu0) | [02-opengl-rendering](./02-opengl-rendering/) |
-| 3 | Centering and Rotation       | [YouTube](https://youtu.be/FiEiXHMQk68) | [03-centering-rotation](./03-centering-rotation/) |
+| # | Topic | Video | Code |
+|---|-------|-------|------|
+| 1 | CAD Model Triangulation | [YouTube](https://youtu.be/O4eI0UdHZBQ) | [01-triangulation](./01-triangulation/) |
+| 2 | Model Rendering in Qt | [YouTube](https://youtu.be/97R_SklZhu0) | [02-opengl-rendering](./02-opengl-rendering/) |
+| 3 | Centering and Rotation | [YouTube](https://youtu.be/FiEiXHMQk68) | [03-centering-rotation](./03-centering-rotation/) |
 | 4 | Adding Lighting with Shaders | [YouTube](https://youtu.be/gktgpwcbHy8) | [04-lighting-shaders](./04-lighting-shaders/) |
-| 5 | Boolean Operations           | [YouTube](https://youtu.be/vkfF0zIc7rk) | [05-boolean-operations](./05-boolean-operations/) |
-| 6 | Coming soon
+| 5 | Boolean Operations | [YouTube](https://youtu.be/vkfF0zIc7rk) | [05-boolean-operations](./05-boolean-operations/) |
+| 6 | Coming soon | — | — |
 
 ## What You'll see
 
